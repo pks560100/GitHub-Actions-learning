@@ -1,0 +1,11 @@
+name: my First GitHub Action
+on:
+  push:
+    branches:
+        - main
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hello World
+        run: echo "Hello Prakash, GitHub Actions is working"

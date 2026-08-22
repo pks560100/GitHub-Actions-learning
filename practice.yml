@@ -1,0 +1,11 @@
+student:
+  name: Prakash
+  role: DevOps Engineer
+  experience: 5 years
+skills:
+  - Azure
+  - AWS
+  - Docker
+  - Kubernetes
+  - Terraform
+  
